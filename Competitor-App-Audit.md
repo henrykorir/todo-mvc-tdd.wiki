@@ -1,9 +1,16 @@
 The site is [http://todolistme.net/](http://todolistme.net/)
 The screenshot of the performance at a glance is as below
 ![](https://github.com/henrykorir/todo-mvc-tdd/blob/master/screenshots/todolistme.PNG)
-## Diagnostics
-### Positives
-* Eliminate render-blocking resources Potential savings of 0 ms
+## Performance Diagnostics
+> pitfalls
+* First Contentful Paint takes 1.4s
+* Time to Interactive 4.3 s
+* Speed Index takes 3.0 s
+* Total Blocking Time takes 320 ms
+* Largest Contentful Paint takes 3.2 s
+* Cumulative Layout Shift takes 0.313
+The above statistics are bottleneck to the performance of the competitor's app
+> Positives
 * Properly size images Potential savings of 5 KiB
 * Defer offscreen images
 * Minify CSS
@@ -12,20 +19,18 @@ The screenshot of the performance at a glance is as below
 * Efficiently encode images
 * Serve images in next-gen formats
 * Enable text compression
-* Preconnect to required origins
-* Initial server response time was short Root document took 440 ms
+* Preconnect to required origins Potential savings of 120 ms
+* Initial server response time was short Root document took 460 ms
 * Avoid multiple page redirects
 * Preload key requests
 * Use video formats for animated content
-* Remove duplicate modules in JavaScript bundles
+* Removed duplicate modules in JavaScript bundles
 * Avoid serving legacy JavaScript to modern browsers
-* Avoids enormous network payloads Total size was 651 KiB
-* Avoids an excessive DOM size 352 elements
+* Preload Largest Contentful Paint image Potential savings of 40 ms
+* Avoids enormous network payloads Total size was 985 KiB
+* Avoids an excessive DOM size 356 elements
 * User Timing marks and measures
-* JavaScript execution time 0.7 s
-* Minimizes main-thread work 2.0 s
-* Minimize third-party usage Third-party code blocked the main thread for 40 ms
+* JavaScript execution time 1.2 s
 * Lazy load third-party resources with facades
 * Uses passive listeners to improve scrolling performance
 * Avoids document.write()
-* Avoid non-composited animations
