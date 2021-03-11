@@ -34,3 +34,4 @@ The above statistics are bottleneck to the performance of the competitor's app
 * Lazy load third-party resources with facades
 * Uses passive listeners to improve scrolling performance
 * Avoids document.write()
+The performance diagnostic of the competitor app provides insights that are key in scaling our app. From the performance, we get to know areas of addition, omission, and improvement.
