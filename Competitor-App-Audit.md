@@ -1,5 +1,4 @@
 # Audit Tests
-1. Competitor app audit test
 The site is [http://todolistme.net/](http://todolistme.net/)
 The screenshot of the performance at a glance is as below
 
