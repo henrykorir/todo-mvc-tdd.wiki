@@ -1,4 +1,3 @@
-# Audit Tests
 The site is [http://todolistme.net/](http://todolistme.net/)
 The screenshot of the performance at a glance is as below
 ![](https://github.com/henrykorir/todo-mvc-tdd/blob/master/screenshots/todolistme.PNG)
