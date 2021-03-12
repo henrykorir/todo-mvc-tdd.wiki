@@ -20,8 +20,6 @@ Below is the direction of using the application
 
 8 - To delete all completed todos tasks click this element.
 
-# Competitor App Audit Report
-
 # Design Pattern 
 The application uses **Model-View-Controller (MVC)** pattern. 
 
