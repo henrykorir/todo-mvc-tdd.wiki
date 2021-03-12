@@ -1,12 +1,13 @@
 # Design Pattern 
 The application uses **Model-View-Controller (MVC)** pattern. 
+
 ![](https://raw.githubusercontent.com/itrascastro/MVC/9b9a6e1e5e8b586c7f964b48bfb86e200c8eea51/docs/01.mvc.png)
-## Model
+> ## Model
 The Model component corresponds to all the data-related logic that the user works with. This can represent either the data that is being transferred between the View and Controller components or any other business logic-related data.
 
-## View
+> ## View
 The View component is used for all the UI logic of the application. 
 
-## Controller
+> ## Controller
 Controllers act as an interface between Model and View components to process all the business logic and incoming requests, manipulate data using the Model component and interact with the Views to render the final output. 
 In the app project, the mvc sources are in their respective folders (model, view, controller).
