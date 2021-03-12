@@ -22,7 +22,7 @@ The assure quality application, the development of the application follows Test-
 The tool used for the testing is jasmine framework
 
 Writing test specification is a below
-       `describe('element removal', function () {
+       `   describe('element removal', function () {
 		it('should remove an entry from the model', function () {
 			// TODO: write test
 			var todo = { id: 42, title: "my todo", completed: true };
@@ -33,4 +33,5 @@ Writing test specification is a below
 
 			expect(model.remove).toHaveBeenCalledWith(42, jasmine.any(Function));
 		});
+           });
 `
