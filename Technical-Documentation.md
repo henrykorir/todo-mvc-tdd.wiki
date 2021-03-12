@@ -69,5 +69,5 @@ The [ControllerSpec.js](https://github.com/henrykorir/todo-mvc-tdd/tree/master/t
 The successful test run is shown below
 ![Test run](https://github.com/henrykorir/todo-mvc-tdd/blob/master/screenshots/test.PNG)
 
-The competitor app audit test that is paramount to scaling our app in the future 
-![Audit](https://github.com/henrykorir/todo-mvc-tdd/wiki/Competitor-App-Audit)
+The competitor app audit test that is paramount to scaling our app in the future is here
+[https://github.com/henrykorir/todo-mvc-tdd/wiki/Competitor-App-Audit](https://github.com/henrykorir/todo-mvc-tdd/wiki/Competitor-App-Audit)
