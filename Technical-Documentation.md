@@ -10,4 +10,7 @@ The View component is used for all the UI logic of the application.
 
 > ## Controller
 Controllers act as an interface between Model and View components to process all the business logic and incoming requests, manipulate data using the Model component and interact with the Views to render the final output. 
-In the app project, the mvc sources are in their respective folders (model, view, controller).
+
+## Testing
+The assure quality application, the development of the application follows Test-Driven-Design (TDD) philosophy which entails writing tests first before coding the functions of the app.
+The tool used for the testing is jasmine framework
