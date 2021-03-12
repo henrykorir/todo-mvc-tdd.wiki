@@ -65,4 +65,5 @@ Below is the direction of using the application
 
 # Competitor App Audit Report
 
-The competitor app audit test that is paramount to scaling our app in the future ![](https://github.com/henrykorir/todo-mvc-tdd/wiki/Competitor-App-Audit)
+The competitor app audit test that is paramount to scaling our app in the future 
+![Audit](https://github.com/henrykorir/todo-mvc-tdd/wiki/Competitor-App-Audit)
