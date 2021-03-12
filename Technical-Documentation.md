@@ -5,17 +5,17 @@ The application uses **Model-View-Controller (MVC)** pattern.
 > ## Model
 The Model component corresponds to all the data-related logic that the user works with. This can represent either the data that is being transferred between the View and Controller components or any other business logic-related data.
 
-_sources: Model.js, Store.js_
+_sources: [Model.js](https://github.com/henrykorir/todo-mvc-tdd/blob/master/js/model.js), [Store.js](https://github.com/henrykorir/todo-mvc-tdd/blob/master/js/store.js)_
 
 > ## View
 The View component is used for all the UI logic of the application. 
 
-_sources: View.js, template.js_
+_sources: [View.js](https://github.com/henrykorir/todo-mvc-tdd/blob/master/js/view.js), [template.js](https://github.com/henrykorir/todo-mvc-tdd/blob/master/js/template.js)_
 
 > ## Controller
 Controllers act as an interface between Model and View components to process all the business logic and incoming requests, manipulate data using the Model component and interact with the Views to render the final output.
  
-_sources: Controller.js_
+_sources: [Controller.js](https://github.com/henrykorir/todo-mvc-tdd/blob/master/js/controller.js)_
 
 # Testing
 The assure quality application, the development of the application follows Test-Driven-Design (TDD) philosophy which entails writing tests first before coding the functions of the app.
