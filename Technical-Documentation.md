@@ -17,7 +17,7 @@ Controllers act as an interface between Model and View components to process all
  
 _sources: Controller.js_
 
-## Testing
+# Testing
 The assure quality application, the development of the application follows Test-Driven-Design (TDD) philosophy which entails writing tests first before coding the functions of the app.
 The tool used for the testing is jasmine framework
 
