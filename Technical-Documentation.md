@@ -62,3 +62,7 @@ Below is the direction of using the application
 7 - To delete one active or completed todo hover over its task name and click this X when appear.
 
 8 - To delete all completed todos tasks click this element.
+
+# Competitor App Audit Report
+
+The competitor app audit test that is paramount to scaling our app in the future ![](https://github.com/henrykorir/todo-mvc-tdd/wiki/Competitor-App-Audit)
