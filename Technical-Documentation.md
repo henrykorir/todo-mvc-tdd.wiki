@@ -41,6 +41,11 @@ Writing test specification is a below
 `
 
 The above test describes element removal and checks that an entry in the model is removed with an expectation that a model's method 'remove' to be called.
+The full test: [test](https://github.com/henrykorir/todo-mvc-tdd/tree/master/test)
+The [ControllerSpec.js](https://github.com/henrykorir/todo-mvc-tdd/tree/master/test/controllerspec.js) has the specifications of the tests and [SpecRunner.js](https://github.com/henrykorir/todo-mvc-tdd/tree/master/test/specrunner.html) is the UI that shows whether the tests _passed_ or _failed_
+
+The successful test run is shown below
+
 # Usage
 
 Below is the direction of using the application
