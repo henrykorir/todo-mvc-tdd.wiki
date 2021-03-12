@@ -23,15 +23,15 @@ The tool used for the testing is jasmine framework
 
 Writing test specification is a below
 
-`describe('new todo', function () {`
- `it('should add a new todo to the model', function () {`
-   `// TODO: write test`
-   `setUpModel([]);`
-   `subject.setView('');`
-			  
-   `view.trigger('newTodo', 'New Todo');`
-   `expect(model.create).toHaveBeenCalledWith(`
-   `'New Todo',`
-   `jasmine.any(Function)`
-   `);`
-`});`
+`describe('element removal', function () {
+	it('should remove an entry from the model', function () {
+		// TODO: write test
+		var todo = { id: 42, title: "my todo", completed: true };
+		setUpModel([todo]);
+
+		subject.setView("");
+		view.trigger("itemRemove", { id: 42 });
+
+		expect(model.remove).toHaveBeenCalledWith(42, jasmine.any(Function));
+	});
+});`
