@@ -45,7 +45,7 @@ The full test: [test](https://github.com/henrykorir/todo-mvc-tdd/tree/master/tes
 The [ControllerSpec.js](https://github.com/henrykorir/todo-mvc-tdd/tree/master/test/controllerspec.js) has the specifications of the tests and [SpecRunner.js](https://github.com/henrykorir/todo-mvc-tdd/tree/master/test/specrunner.html) is the UI that shows whether the tests _passed_ or _failed_
 
 The successful test run is shown below
-
+![Test run](https://github.com/henrykorir/todo-mvc-tdd/blob/master/screenshots/test.PNG)
 # Usage
 
 Below is the direction of using the application
