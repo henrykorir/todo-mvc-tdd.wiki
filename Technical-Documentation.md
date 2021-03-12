@@ -20,3 +20,20 @@ _sources: Controller.js_
 ## Testing
 The assure quality application, the development of the application follows Test-Driven-Design (TDD) philosophy which entails writing tests first before coding the functions of the app.
 The tool used for the testing is jasmine framework
+
+Writing test specification is a below
+
+`
+describe('new todo', function () {
+		it('should add a new todo to the model', function () {
+			// TODO: write test
+			  setUpModel([]);
+			  subject.setView('');
+			  
+			  view.trigger('newTodo', 'New Todo');
+			  expect(model.create).toHaveBeenCalledWith(
+				'New Todo',
+				jasmine.any(Function)
+			  );
+		});
+`
